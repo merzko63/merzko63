@@ -9,7 +9,7 @@
   
   I enjoy building websites and creating plugins for Minecraft. At the moment, I’m planning to learn Rust and write my own Minecraft server core
 
-  <img width="160" src="https://github.com/user-attachments/assets/469d9891-5925-41d1-ad34-bfc9ad356944" />
+  <img width="160" alt="11" src="https://github.com/user-attachments/assets/9d8425f9-be72-4159-acbe-8eedca619c76" />
 
 </div>
 
